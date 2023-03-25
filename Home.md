@@ -1,7 +1,7 @@
 # Pyenv + venv で環境構築
 
 ## Pyenvインストール
-管理者権限でPowerShell起動詩歌を実行。
+管理者権限でPowerShell起動し以下を実行。
 ```
 Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/pyenv-win/pyenv-win/master/pyenv-win/install-pyenv-win.ps1" -OutFile "./install-pyenv-win.ps1"; &"./install-pyenv-win.ps1"
 ```
